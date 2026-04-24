@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "615968819401",
+    "firebase_url": "https://rfiq10-bf8d4-default-rtdb.firebaseio.com",
+    "project_id": "rafiq10-bf8d4",
+    "storage_bucket": "rfiq10-bf8d4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:615968819401:android:f18774ce08970ef1202518",
+        "android_client_info": {
+          "package_name": "com.example.rafiq"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "615968819401-85c8ofehn61hhbljr247re06jk9rlqhb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.rafiq",
+            "certificate_hash": "aa9be6f8352e1dad052fb6a1ac493331c9832226"
+          }
+        },
+        {
+          "client_id": "615968819401-5nivmi5j86lasd9hhtvfbc4kvjdoi7u7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgm02h1T14asrBXVw7iIsM8O9F293eJ4I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "615968819401-5nivmi5j86lasd9hhtvfbc4kvjdoi7u7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
